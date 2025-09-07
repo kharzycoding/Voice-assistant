@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bilal's Voice Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+  <div class="app">
+    <header>
+      <h1>🎙️ Bilal's Voice Assistant</h1>
+      <p class="subtitle">Say commands to control the site</p>
+    </header>
+<body>
+  <div class="container">
+    <h1>🤖 Jarvis Voice Assistant</h1>
+    <div id="mic-container">
+      <div id="mic"></div>
+    </div>
+    <button id="start-btn">🎤 Start Listening</button>
+    <div id="output">Say a command...</div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+    <!-- Mic Control -->
+    <button id="startBtn" class="mic-btn">🎤</button>
+    <p id="status">Tap mic & speak a command</p>
+
+    <!-- Main Content -->
+    <main id="content" class="card">
+      <h2>Home</h2>
+      <p>Try commands like: "dark mode", "about section", "projects", "hello", "change background to red".</p>
+    </main>
+
+    <!-- Floating Commands Panel -->
+    <aside class="commands">
+      <h3>Available Commands</h3>
+      <ul>
+        <li>"dark mode" / "light mode"</li>
+        <li>"about section"</li>
+        <li>"projects"</li>
+        <li>"hello"</li>
+        <li>"change background to [color]"</li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
